@@ -3,6 +3,15 @@ window.NORDENBOX_CONTENT_INDEX = {
     {
       "key": "fictions",
       "label": "Fictions",
+      "title": "一个人的海滩",
+      "href": "fictions/fiction-one-persons-beach.html",
+      "excerpt": "电影剧本 · 罗登",
+      "date": "2026-11-09T11:50:07.830Z",
+      "format": "screenplay"
+    },
+    {
+      "key": "fictions",
+      "label": "Fictions",
       "title": "红尘",
       "href": "fictions/fiction-red-dust.html",
       "excerpt": "一部从火车站和河南小城展开的电影剧本。",
@@ -629,6 +638,15 @@ window.NORDENBOX_CONTENT_INDEX = {
       }
     ],
     "fictions": [
+      {
+        "key": "fictions",
+        "label": "Fictions",
+        "title": "一个人的海滩",
+        "href": "fictions/fiction-one-persons-beach.html",
+        "excerpt": "电影剧本 · 罗登",
+        "date": "2026-11-09T11:50:07.830Z",
+        "format": "screenplay"
+      },
       {
         "key": "fictions",
         "label": "Fictions",

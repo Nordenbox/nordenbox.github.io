@@ -58,6 +58,7 @@ const FICTION_FORMATS = {
   'fictions/fiction-warm-machine.html': 'literature',
   'fictions/fiction-columbus-care-instructions.html': 'literature',
   'fictions/fiction-far-east-express.html': 'screenplay',
+  'fictions/fiction-one-persons-beach.html': 'screenplay',
   'fictions/golden-fleece/fiction-golden-fleece.html': 'literature',
   'fictions/maiden-tiger/fiction-maiden-tiger.html': 'literature',
   'fictions/icarus/fiction-icarussfall.html': 'literature',
