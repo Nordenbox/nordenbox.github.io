@@ -1,13 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About · Nordenbox</title>
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
-  <meta name="description" content="About Nordenbox — 关于这个站点和它的作者。">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="About Nordenbox — 关于这个站点和它的作者。">
+  <link rel="canonical" href="https://www.nordenbox.com/about.html">
+  <meta property="og:title" content="About">
+  <meta property="og:description" content="About Nordenbox — 关于这个站点和它的作者。">
+  <meta property="og:url" content="https://www.nordenbox.com/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.nordenbox.com/assets/nordenbox.jpg">
+  <meta name="twitter:card" content="summary">
 </head>
 <body>
 
@@ -15,8 +22,7 @@
   <div class="masthead">
     <h1 class="page-title">NORDENBOX</h1>
   </div>
-
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="Main navigation">
     <a href="home.html">Home</a>
     <span class="dot">·</span>
     <a href="essays.html">Essays</a>
@@ -26,8 +32,8 @@
     <a href="podcasts.html">Podcasts</a>
     <span class="dot">·</span>
     <a href="projects.html">Projects</a>
-      <span class="dot">·</span>
-      <a href="about.html" class="active">About</a>
+    <span class="dot">·</span>
+    <a href="about.html" class="active" aria-current="page">About</a>
   </nav>
 </header>
 
@@ -58,6 +64,5 @@
 <footer class="site-footer">
   <p>© 2026 Nordenbox</p>
 </footer>
-
 </body>
 </html>

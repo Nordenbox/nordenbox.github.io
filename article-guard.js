@@ -3,14 +3,8 @@
   if (!articleRoot) return;
 
   const sourceLink = document.querySelector('.article-source .source-link');
-  if (!sourceLink) return;
 
   document.body.classList.add('protect-copy');
-
-  const pageTitle =
-    document.querySelector('.section-title')?.textContent?.trim() ||
-    document.title.replace(/\s*·\s*Nordenbox$/, '').trim();
-  const sourceHref = sourceLink.href || location.href;
 
   document.addEventListener('contextmenu', (event) => {
     if (event.target.closest('.project, .article-source')) {
@@ -18,14 +12,21 @@
     }
   });
 
-  document.addEventListener('copy', (event) => {
-    const selection = window.getSelection()?.toString().trim();
-    if (!selection) return;
+  const blockClipboard = (event) => {
+    const selection = window.getSelection();
+    // Also catch Select All selections that start outside the article.
+    const includesArticle = selection && Array.from(
+      { length: selection.rangeCount },
+      (_, index) => selection.getRangeAt(index)
+    ).some((range) => range.intersectsNode(articleRoot));
+    if (articleRoot.contains(event.target) || includesArticle) {
+      event.preventDefault();
+    }
+  };
+  document.addEventListener('copy', blockClipboard);
+  document.addEventListener('cut', blockClipboard);
 
-    const trailer = '\n\nSource: ' + pageTitle + '\n' + sourceHref;
-    event.clipboardData.setData('text/plain', selection + trailer);
-    event.preventDefault();
-  });
+  articleRoot.addEventListener('dragstart', (event) => event.preventDefault());
 
   document.addEventListener('keydown', (event) => {
     const key = event.key.toLowerCase();
@@ -33,6 +34,9 @@
       event.preventDefault();
     }
   });
+
+  // Preserve the existing folding scope; copy protection does not require folding.
+  if (!sourceLink) return;
 
   const blocks = Array.from(articleRoot.children).filter((element) => {
     if (!(element instanceof HTMLElement)) return false;

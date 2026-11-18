@@ -1,0 +1,1044 @@
+{
+  "origin": "https://www.nordenbox.com",
+  "pages": {
+    "404.html": {
+      "title": "404",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "",
+      "noindex": true
+    },
+    "about.html": {
+      "title": "About",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "about"
+    },
+    "art-review.html": {
+      "title": "Art Review",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "essays"
+    },
+    "essays.html": {
+      "title": "Essays",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "essays"
+    },
+    "essays/a-twenty-seven-year-awaits-me-and-journey-goes-on.html": {
+      "title": "A Twenty-Seven-Year Awaits Me and Journey Goes On",
+      "language": "en",
+      "kind": "article",
+      "nav": "essays",
+      "section": "essays",
+      "date": "2026-08-12T14:02:58.392Z"
+    },
+    "essays/chinese-middle-aged-men-and-alcohol.html": {
+      "title": "Chinese Middle-Aged Men and Alcohol: Navigating a Complex Relationship",
+      "language": "en",
+      "kind": "article",
+      "nav": "essays",
+      "section": "essays",
+      "date": "2026-08-12T14:02:58.393Z"
+    },
+    "essays/cultural-revolution-first-love-modernism.html": {
+      "title": "Cultural Revolution is the first love of Modernism to Chinese people and their aesthetics",
+      "language": "en",
+      "kind": "article",
+      "nav": "essays",
+      "section": "essays",
+      "date": "2026-08-12T14:02:58.393Z"
+    },
+    "essays/is-the-world-worse.html": {
+      "title": "Is the world worse?",
+      "language": "en",
+      "kind": "article",
+      "nav": "essays",
+      "section": "essays",
+      "date": "2026-08-12T14:02:58.394Z"
+    },
+    "essays/mythology-modern-narrative-conflict.html": {
+      "title": "Mythology and Modern Narrative: A Conflict",
+      "language": "en",
+      "kind": "article",
+      "nav": "essays",
+      "section": "essays",
+      "date": "2026-08-12T14:02:58.394Z"
+    },
+    "essays/when-you-and-buffett-drink-the-same-1-50-cokes-then.html": {
+      "title": "When You and Buffett Drink the Same $1.50 Cokes, Then…",
+      "language": "en",
+      "kind": "article",
+      "nav": "essays",
+      "section": "essays",
+      "date": "2026-08-12T14:02:58.394Z"
+    },
+    "essays/why-i-believed-suzume-was-not-superior-to-your-name.html": {
+      "title": "Why I believed that <Suzume> was not superior to <Your Name>",
+      "language": "en",
+      "kind": "article",
+      "nav": "essays",
+      "section": "essays",
+      "date": "2026-08-12T14:02:58.394Z"
+    },
+    "fictions.html": {
+      "title": "Fictions",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "fictions"
+    },
+    "fictions/fiction-a-kill-from-heaven.html": {
+      "title": "A Kill From Heaven",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.491Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-central-hotel.html": {
+      "title": "中央饭店",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:12.911Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-columbus-care-instructions.html": {
+      "title": "关于哥伦布的养护说明",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.831Z",
+      "format": "literature"
+    },
+    "fictions/fiction-conjuring.html": {
+      "title": "The Conjure",
+      "language": "en",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.504Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-far-east-express.html": {
+      "title": "远东特快",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.840Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-lilie-2.html": {
+      "title": "Lilie 2.0",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.632Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-new-republic.html": {
+      "title": "New Republic",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.622Z",
+      "format": "literature"
+    },
+    "fictions/fiction-one-persons-beach.html": {
+      "title": "一个人的海滩",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-11-09T11:50:07.830Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-police-no-regrets.html": {
+      "title": "战警之无悔",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:12.920Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-red-dust.html": {
+      "title": "红尘",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:12.930Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-shame.html": {
+      "title": "Shame",
+      "language": "en",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:12.914Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-the-funeral.html": {
+      "title": "The Funeral V7.5",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.642Z",
+      "format": "screenplay"
+    },
+    "fictions/fiction-three-kingdoms-reflections.html": {
+      "title": "三国心事",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.925Z",
+      "format": "literature"
+    },
+    "fictions/fiction-untitled-dream-of-the-red-chamber.html": {
+      "title": "未定名之红楼梦作品",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:12.018Z",
+      "format": "literature"
+    },
+    "fictions/fiction-warm-machine.html": {
+      "title": "温暖的机器 · The Warm Machine",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-28T13:18:11.748Z",
+      "format": "literature"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-0.html": {
+      "title": "The Golden Fleece · 金羊毛 · 楔子",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-1.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第一章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-10.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第十章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-11.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第十一章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-12.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第十二章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-13.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第十三章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-14.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第十四章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-15.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第十五章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-2.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第二章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-3.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第三章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-4.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第四章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-5.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第五章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-6.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第六章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-7.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第七章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-8.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第八章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece-9.html": {
+      "title": "The Golden Fleece · 金羊毛 · 第九章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/golden-fleece/fiction-golden-fleece.html": {
+      "title": "The Golden Fleece · 金羊毛",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-09-09T15:17:00.662Z",
+      "format": "literature"
+    },
+    "fictions/icarus/fiction-icarussfall-0.html": {
+      "title": "楔子 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-1.html": {
+      "title": "第一章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-10.html": {
+      "title": "第十章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-11.html": {
+      "title": "第十一章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-12.html": {
+      "title": "第十二章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-13.html": {
+      "title": "第十三章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-14.html": {
+      "title": "第十四章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-15.html": {
+      "title": "第十五章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-16.html": {
+      "title": "第十六章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-17.html": {
+      "title": "第十七章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-18.html": {
+      "title": "第十八章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-19.html": {
+      "title": "第十九章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-2.html": {
+      "title": "第二章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-20.html": {
+      "title": "第二十章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-21.html": {
+      "title": "第二十一章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-22.html": {
+      "title": "第二十二章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-23.html": {
+      "title": "第二十三章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-24.html": {
+      "title": "第二十四章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-25.html": {
+      "title": "第二十五章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-26.html": {
+      "title": "第二十六章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-27.html": {
+      "title": "第二十七章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-3.html": {
+      "title": "第三章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-4.html": {
+      "title": "第四章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-5.html": {
+      "title": "第五章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-6.html": {
+      "title": "第六章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-7.html": {
+      "title": "第七章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-8.html": {
+      "title": "第八章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall-9.html": {
+      "title": "第九章 · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/icarus/fiction-icarussfall.html": {
+      "title": "Icarus's Fall · 伊卡洛斯的坠落",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-08-12T14:02:58.425Z",
+      "format": "literature"
+    },
+    "fictions/literature.html": {
+      "title": "Literature 文学",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-1.html": {
+      "title": "第一章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-10.html": {
+      "title": "第十章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-11.html": {
+      "title": "第十一章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-12.html": {
+      "title": "第十二章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-13.html": {
+      "title": "第十三章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-14.html": {
+      "title": "第十四章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-15.html": {
+      "title": "第十五章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-16.html": {
+      "title": "第十六章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-17.html": {
+      "title": "第十七章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-2.html": {
+      "title": "第二章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-3.html": {
+      "title": "第三章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-4.html": {
+      "title": "第四章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-5.html": {
+      "title": "第五章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-6.html": {
+      "title": "第六章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-7.html": {
+      "title": "第七章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-8.html": {
+      "title": "第八章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger-9.html": {
+      "title": "第九章 · 少女与虎",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/maiden-tiger/fiction-maiden-tiger.html": {
+      "title": "Maiden & Tiger · 少女与虎",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-08-12T14:02:58.431Z",
+      "format": "literature"
+    },
+    "fictions/new-republic/fiction-new-republic-0.html": {
+      "title": "New Republic · 序章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/new-republic/fiction-new-republic-1.html": {
+      "title": "New Republic · 第一章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/new-republic/fiction-new-republic-2.html": {
+      "title": "New Republic · 第二章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/new-republic/fiction-new-republic-3.html": {
+      "title": "New Republic · 第三章",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions"
+    },
+    "fictions/screenplays.html": {
+      "title": "Screenplays 剧本",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "fictions"
+    },
+    "fictions/the-flame-and-bouquet.html": {
+      "title": "The Flame and Bouquet",
+      "language": "en",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-08-12T14:02:58.431Z",
+      "format": "literature"
+    },
+    "home.html": {
+      "title": "Nordenbox · Home",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "home"
+    },
+    "index.html": {
+      "title": "Nordenbox · Real Fantasy",
+      "language": "en",
+      "kind": "collection",
+      "nav": ""
+    },
+    "non-fiction-asia-center-abbreviated.html": {
+      "title": "亚洲中心删节版",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.210Z"
+    },
+    "non-fiction-asia-center.html": {
+      "title": "亚洲中心",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.210Z"
+    },
+    "non-fiction-breeze-of-ancientry.html": {
+      "title": "Breeze of Ancientry",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.211Z"
+    },
+    "non-fiction-clear-sky-cold-forest.html": {
+      "title": "晴空寒林",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.211Z"
+    },
+    "non-fiction-dalai-birthplace-travelogue.html": {
+      "title": "达赖诞生地游记",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.435Z"
+    },
+    "non-fiction-empty-mountains-spiritual-rain.html": {
+      "title": "空山灵雨",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.436Z"
+    },
+    "non-fiction-entry.html": {
+      "title": "Non-fiction",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "essays",
+      "canonical": "non-fiction.html",
+      "noindex": true
+    },
+    "non-fiction-far-east-diary.html": {
+      "title": "远东日记",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.212Z"
+    },
+    "non-fiction-feedback-and-resonance.html": {
+      "title": "反馈与唱和",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.437Z"
+    },
+    "non-fiction-kashgar-sketches.html": {
+      "title": "喀什嘎尔速写",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.437Z"
+    },
+    "non-fiction-kingdom-of-spirit.html": {
+      "title": "Kingdom of Spirit",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.437Z"
+    },
+    "non-fiction-land-beneath-eagle-wings.html": {
+      "title": "鹰翅下的土地",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.438Z"
+    },
+    "non-fiction-mahadevi-panthon.html": {
+      "title": "Mahadevi Panthon",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.213Z"
+    },
+    "non-fiction-milefo-and-messiah.html": {
+      "title": "弥勒佛与弥赛亚",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.438Z"
+    },
+    "non-fiction-pingjiang-impression.html": {
+      "title": "平江即景",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.214Z"
+    },
+    "non-fiction-qinghai-lake-rock-art.html": {
+      "title": "凝固的激情-青海湖地区的岩画初探",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.439Z"
+    },
+    "non-fiction-robot-theater.html": {
+      "title": "机器人剧场",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.214Z"
+    },
+    "non-fiction-small-town-spring-autumn.html": {
+      "title": "小城春秋",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.215Z"
+    },
+    "non-fiction-sutlers-frontier-feast.html": {
+      "title": "战争小贩：前线盛宴",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.215Z"
+    },
+    "non-fiction-the-secret-history-of-the-mongols.html": {
+      "title": "奇书蒙古秘史",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.215Z"
+    },
+    "non-fiction-untitled-wargame-outline.html": {
+      "title": "某未定名战棋游戏大纲",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:49:09.216Z"
+    },
+    "non-fiction-vladivostok.html": {
+      "title": "Vladivostok",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.441Z"
+    },
+    "non-fiction-walking-around-the-ring-road.html": {
+      "title": "绕城别走",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-08-12T14:02:58.441Z"
+    },
+    "non-fiction-yaluzangbu-canyon-notes.html": {
+      "title": "雅鲁藏布峡谷考察记",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "essays",
+      "section": "non-fiction",
+      "date": "2026-09-27T23:51:33.303Z"
+    },
+    "non-fiction.html": {
+      "title": "Non-fiction",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "essays"
+    },
+    "podcasts.html": {
+      "title": "Podcasts",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "podcasts"
+    },
+    "projects.html": {
+      "title": "Projects",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": "projects"
+    },
+    "projects/projects-psalm.html": {
+      "title": "Psalm of the Endless Azure",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "projects",
+      "section": "projects",
+      "date": "2026-08-12T14:02:58.442Z"
+    },
+    "projects/projects-sulters.html": {
+      "title": "SULTERS",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "projects",
+      "section": "projects",
+      "date": "2026-09-27T23:49:09.218Z"
+    },
+    "razzmatazz/columbus-wont-drink-still-water.html": {
+      "title": "哥伦布不喝静止的水",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "section": "razzmatazz",
+      "date": "2026-08-12T14:02:58.443Z"
+    },
+    "razzmatazz/index.html": {
+      "title": "Razzmatazz",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": ""
+    },
+    "razzmatazz/travelling.html": {
+      "title": "Travelling Writing",
+      "language": "zh-CN",
+      "kind": "collection",
+      "nav": ""
+    },
+    "razzmatazz/travellingwriting/travelling-breeze-of-ancientry.html": {
+      "title": "Breeze of Ancientry",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-breeze-of-ancientry.html"
+    },
+    "razzmatazz/travellingwriting/travelling-center-of-asia.html": {
+      "title": "亚洲中心",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-asia-center.html"
+    },
+    "razzmatazz/travellingwriting/travelling-clear-sky-cold-forest.html": {
+      "title": "晴空寒林",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-clear-sky-cold-forest.html"
+    },
+    "razzmatazz/travellingwriting/travelling-dalai-lama-birthplace.html": {
+      "title": "十四世达赖喇嘛诞生地游记",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-dalai-birthplace-travelogue.html"
+    },
+    "razzmatazz/travellingwriting/travelling-detour-around-the-city.html": {
+      "title": "绕城别走",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-walking-around-the-ring-road.html"
+    },
+    "razzmatazz/travellingwriting/travelling-empty-mountain-rain.html": {
+      "title": "空山灵雨",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-empty-mountains-spiritual-rain.html"
+    },
+    "razzmatazz/travellingwriting/travelling-far-east-diary.html": {
+      "title": "远东日记",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-far-east-diary.html"
+    },
+    "razzmatazz/travellingwriting/travelling-kashgar-sketches.html": {
+      "title": "喀什嘎尔速写",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-kashgar-sketches.html"
+    },
+    "razzmatazz/travellingwriting/travelling-kingdom-of-spirit.html": {
+      "title": "Kingdom of Spirit",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-kingdom-of-spirit.html"
+    },
+    "razzmatazz/travellingwriting/travelling-land-under-eagle-wings.html": {
+      "title": "鹰翅下的土地",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-land-beneath-eagle-wings.html"
+    },
+    "razzmatazz/travellingwriting/travelling-pingjiang-scenes.html": {
+      "title": "平江即景",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-pingjiang-impression.html"
+    },
+    "razzmatazz/travellingwriting/travelling-qinghai-petroglyphs.html": {
+      "title": "凝固的激情——青海湖地区的岩画初探",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-qinghai-lake-rock-art.html"
+    },
+    "razzmatazz/travellingwriting/travelling-small-town-annals.html": {
+      "title": "小城春秋",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-small-town-spring-autumn.html"
+    },
+    "razzmatazz/travellingwriting/travelling-vladivostok.html": {
+      "title": "在符拉迪沃斯托克的旅行",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-vladivostok.html"
+    },
+    "razzmatazz/travellingwriting/travelling-yarlung-tsangpo-gorge.html": {
+      "title": "雅鲁藏布峡谷考察记",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "",
+      "canonical": "non-fiction-yaluzangbu-canyon-notes.html"
+    }
+  },
+  "podcasts": [
+    {
+      "title": "Sherlock and Watson",
+      "href": "podcasts.html#sherlock-and-watson",
+      "excerpt": "两人的关系，而不是破案桥段和推理，让现代读者看到一种非常新的魅力。",
+      "date": "2026-08-02T00:00:00.000Z",
+      "label": "Podcasts"
+    },
+    {
+      "title": "Dubliners - Two Stories: Eveline/The Dead",
+      "href": "podcasts.html#dublin-joyce-and-the-dead",
+      "excerpt": "乔伊斯的《都柏林人》小说集中的两篇，围绕〈The Dead〉等文本展开。",
+      "date": "2026-08-01T00:00:00.000Z",
+      "label": "Podcasts"
+    }
+  ]
+}

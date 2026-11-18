@@ -7,32 +7,38 @@
   <title>Podcasts · Nordenbox</title>
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600&display=swap"
     rel="stylesheet">
-  <meta name="description" content="Podcasts — Nordenbox 的播客节目。">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="Podcasts — Nordenbox 的播客节目。">
+  <link rel="canonical" href="https://www.nordenbox.com/podcasts.html">
+  <meta property="og:title" content="Podcasts">
+  <meta property="og:description" content="Podcasts — Nordenbox 的播客节目。">
+  <meta property="og:url" content="https://www.nordenbox.com/podcasts.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.nordenbox.com/assets/nordenbox.jpg">
+  <meta name="twitter:card" content="summary">
 </head>
 
 <body>
 
   <header class="site-header">
-    <div class="masthead">
-      <h1 class="page-title">NORDENBOX</h1>
-    </div>
-
-    <nav class="site-nav">
-      <a href="home.html">Home</a>
-      <span class="dot">·</span>
-      <a href="essays.html">Essays</a>
-      <span class="dot">·</span>
-      <a href="fictions.html">Fictions</a>
-      <span class="dot">·</span>
-      <a href="podcasts.html" class="active">Podcasts</a>
-      <span class="dot">·</span>
-      <a href="projects.html">Projects</a>
-      <span class="dot">·</span>
-      <a href="about.html">About</a>
-    </nav>
-  </header>
+  <div class="masthead">
+    <h1 class="page-title">NORDENBOX</h1>
+  </div>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <span class="dot">·</span>
+    <a href="essays.html">Essays</a>
+    <span class="dot">·</span>
+    <a href="fictions.html">Fictions</a>
+    <span class="dot">·</span>
+    <a href="podcasts.html" class="active" aria-current="page">Podcasts</a>
+    <span class="dot">·</span>
+    <a href="projects.html">Projects</a>
+    <span class="dot">·</span>
+    <a href="about.html">About</a>
+  </nav>
+</header>
 
   <main class="page">
     <h2 class="section-title">Podcasts</h2>
@@ -55,7 +61,6 @@
 
         </p>
         <p class="podcast-links">
-          <!-- TODO: 把下面这个链接换成你的真实音频/平台地址 -->
           <a href="https://hardimage.pro/episodes/145" target="_blank" rel="noopener">
             收听本期节目 →
           </a>
@@ -70,7 +75,6 @@
         </p>
         <p>即便今天，我们依然渴望获得一种超越亲缘、婚姻、家族、和利益互补的朋友关系，一种建立在性格互补、知识互补、甚至情感互补之上的伙伴关系。这是这部作品永恒的魅力。</p>
         <p class="podcast-links">
-          <!-- TODO: 同样换成真实外链 -->
           <a href="https://hardimage.pro/episodes/148" target="_blank" rel="noopener">
             收听本期节目 →
           </a>
@@ -79,35 +83,24 @@
 
       <!-- 占位节目 1：以后直接复制这一块改内容 -->
       <article class="podcast-episode">
-        <h3>Coming soon · 占位节目 1</h3>
+        <h3>Coming soon</h3>
         <p>
-          以后新增节目，就复制这一段，把标题、简介、链接改掉即可。
+          更多节目正在筹备中。
         </p>
         <p class="podcast-links">
-          <a href="#" onclick="return false;">尚未上线</a>
+          <span class="coming-soon">尚未上线</span>
         </p>
       </article>
 
-      <!-- 占位节目 2 -->
-      <article class="podcast-episode">
-        <h3>Coming soon · 占位节目 2</h3>
-        <p>
-          这里完全可以先空着，等你有新系列：比如《金羊毛》的导读，或者写作谈。
-        </p>
-        <p class="podcast-links">
-          <a href="#" onclick="return false;">尚未上线</a>
-        </p>
-      </article>
 
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 Nordenbox</p>
-  </footer>
+  <p>© 2026 Nordenbox</p>
+</footer>
 <script defer src="content-index.js"></script>
 <script defer src="site-feed.js"></script>
-
 </body>
 
 </html>

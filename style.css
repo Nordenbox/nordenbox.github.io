@@ -237,8 +237,8 @@ body.protect-copy .lead {
 
 body.protect-copy .project,
 body.protect-copy .project * {
-  -webkit-user-select: text;
-  user-select: text;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 body.protect-copy img {
@@ -255,7 +255,7 @@ body.protect-copy img {
 }
 
 .article-fold.is-open {
-  max-height: 4000px;
+  max-height: none;
   opacity: 1;
 }
 

@@ -4,14 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nordenbox · Home</title>
-  <meta name="description" content="Nordenbox — 小说、随笔、播客与游戏项目的个人站点。">
-  <meta property="og:title" content="Nordenbox">
-  <meta property="og:description" content="小说、随笔、播客与游戏项目的个人站点。">
-  <meta property="og:image" content="https://www.nordenbox.com/assets/nordenbox.jpg">
-  <meta property="og:type" content="website">
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="Nordenbox — 小说、随笔、播客与游戏项目的个人站点。">
+  <link rel="canonical" href="https://www.nordenbox.com/home.html">
+  <meta property="og:title" content="Nordenbox · Home">
+  <meta property="og:description" content="Nordenbox — 小说、随笔、播客与游戏项目的个人站点。">
+  <meta property="og:url" content="https://www.nordenbox.com/home.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.nordenbox.com/assets/nordenbox.jpg">
+  <meta name="twitter:card" content="summary">
 </head>
 <body>
 
@@ -20,9 +23,8 @@
   <div class="masthead">
     <h1 class="page-title">NORDENBOX</h1>
   </div>
-
-  <nav class="site-nav">
-    <a href="home.html" class="active">Home</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="home.html" class="active" aria-current="page">Home</a>
     <span class="dot">·</span>
     <a href="essays.html">Essays</a>
     <span class="dot">·</span>
@@ -31,8 +33,8 @@
     <a href="podcasts.html">Podcasts</a>
     <span class="dot">·</span>
     <a href="projects.html">Projects</a>
-      <span class="dot">·</span>
-      <a href="about.html">About</a>
+    <span class="dot">·</span>
+    <a href="about.html">About</a>
   </nav>
 </header>
 
@@ -54,8 +56,8 @@
   <section class="home-section">
     <h3 class="home-section-title"><a href="essays.html">Essays</a></h3>
     <ul class="home-list">
-      <li><a href="essays.html#one-battle-after-another">One Battle After Another</a> — 一战再战</li>
-      <li><a href="essays.html#ff7-rebirth-journey">A Twenty-Seven-Year Awaits Me and Journey Goes On</a> — 最终幻想 VII Rebirth 回顾</li>
+      <li><a href="art-review.html">Art Review</a> — 文艺评论</li>
+      <li><a href="essays/a-twenty-seven-year-awaits-me-and-journey-goes-on.html">A Twenty-Seven-Year Awaits Me and Journey Goes On</a> — 最终幻想 VII Rebirth 回顾</li>
     </ul>
   </section>
 
@@ -98,6 +100,5 @@
 </footer>
 <script defer src="content-index.js"></script>
 <script defer src="site-feed.js"></script>
-
 </body>
 </html>
