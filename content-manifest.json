@@ -1023,6 +1023,16 @@
       "kind": "article",
       "nav": "",
       "canonical": "non-fiction-yaluzangbu-canyon-notes.html"
+    },
+    "fictions/fiction-homeland.html": {
+      "title": "故国",
+      "language": "zh-CN",
+      "kind": "article",
+      "nav": "fictions",
+      "section": "fictions",
+      "date": "2026-11-27T04:00:00.000Z",
+      "format": "literature",
+      "description": "故国 — 罗登的小说。雪峰寺中的旧事与重逢，牵动故国、权力与情爱。"
     }
   },
   "podcasts": [

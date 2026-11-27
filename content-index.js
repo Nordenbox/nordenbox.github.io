@@ -3,6 +3,15 @@ window.NORDENBOX_CONTENT_INDEX = {
     {
       "key": "fictions",
       "label": "Fictions",
+      "title": "故国",
+      "href": "fictions/fiction-homeland.html",
+      "excerpt": "小说 · 罗登。雪峰寺中的旧事与重逢，牵动故国、权力与情爱。",
+      "date": "2026-11-27T04:00:00.000Z",
+      "format": "literature"
+    },
+    {
+      "key": "fictions",
+      "label": "Fictions",
       "title": "一个人的海滩",
       "href": "fictions/fiction-one-persons-beach.html",
       "excerpt": "电影剧本 · 罗登",
@@ -512,6 +521,15 @@ window.NORDENBOX_CONTENT_INDEX = {
       }
     ],
     "fictions": [
+      {
+        "key": "fictions",
+        "label": "Fictions",
+        "title": "故国",
+        "href": "fictions/fiction-homeland.html",
+        "excerpt": "小说 · 罗登。雪峰寺中的旧事与重逢，牵动故国、权力与情爱。",
+        "date": "2026-11-27T04:00:00.000Z",
+        "format": "literature"
+      },
       {
         "key": "fictions",
         "label": "Fictions",
